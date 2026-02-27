@@ -1,0 +1,9 @@
+Order_ID,Customer_ID,Order_Date,Category,Order_Total
+O-001,C-101,2023-06-01,Electronics,450
+O-002,C-102,2023-06-15,Apparel,85
+O-003,C-101,2023-06-20,Home,120
+O-004,C-104,2023-07-05,Electronics,300
+O-005,C-103,2023-07-10,Apparel,60
+O-006,C-105,2023-08-01,Home,210
+O-007,C-103,2023-08-15,Electronics,600
+O-008,C-105,2023-08-20,Apparel,45
