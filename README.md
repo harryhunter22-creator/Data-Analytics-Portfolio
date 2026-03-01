@@ -26,6 +26,10 @@ Welcome to my portfolio! I am a Data Analyst specializing in transforming raw da
 
 ---
 
-## 📫 Let's Connect
-* **LinkedIn:** [Insert your LinkedIn URL here]
-* **Email:** [Insert your Email here]
+### 3. Real Estate Data Cleaning Pipeline (ETL)
+**Objective:** Engineered an ETL pipeline in MySQL to clean and standardize a highly unstructured, human-entered real estate dataset, preparing it for business intelligence reporting.
+* **Tools:** MySQL
+* **Key Skills:** Data Cleansing, DML (`UPDATE` statements), `NULL` Handling, String Manipulation (`TRIM`, `REPLACE`, `UPPER`), and Data Type Casting.
+* **The Code:** [Click here to view the SQL script](03_Data_Cleaning_Real_Estate.sql)
+
+
